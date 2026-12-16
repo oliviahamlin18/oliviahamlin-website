@@ -123,3 +123,12 @@ footer p { margin: 0; max-width: none; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Initial consultation page */
+.consult { max-width: 44rem; margin: 0 auto; padding: clamp(4rem, 9vw, 8rem) 1.5rem; }
+.consult h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 1.05; margin-bottom: 1rem; text-wrap: balance; }
+.consult .lead { font-family: var(--display); font-size: 1.6rem; color: var(--taupe); margin-bottom: 2rem; }
+.consult p { max-width: none; }
+.consult .note { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.25rem; font-size: .95rem; color: var(--muted); }
+.consult .btn { margin-top: 1rem; background: var(--ink); color: var(--white); }
+.consult .btn:hover { background: var(--taupe); }

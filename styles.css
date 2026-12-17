@@ -132,3 +132,10 @@ footer p { margin: 0; max-width: none; }
 .consult .note { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.25rem; font-size: .95rem; color: var(--muted); }
 .consult .btn { margin-top: 1rem; background: var(--ink); color: var(--white); }
 .consult .btn:hover { background: var(--taupe); }
+
+/* Resources page */
+.resources h2 { font-size: 1.9rem; margin: 2.5rem 0 .5rem; }
+.resources ul { list-style: none; margin: 0; padding: 0; }
+.resources li { border-top: 1px solid var(--line); padding: 1rem 0; }
+.resources li a { display: block; font-weight: 500; text-underline-offset: 4px; }
+.resources li span { color: var(--muted); font-size: 1rem; }

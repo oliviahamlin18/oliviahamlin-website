@@ -174,3 +174,22 @@ nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
 .consult:not(.resources) { max-width: 40rem; padding-top: clamp(3rem, 6vw, 5rem); }
 .consult:not(.resources) h1 { font-family: var(--body); font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.2; }
 .consult:not(.resources) .lead { font-family: var(--body); font-size: 1.125rem; }
+
+/* Resources page: smaller, lighter type */
+.resources { max-width: 40rem; padding-top: clamp(2.5rem, 5vw, 4.5rem); }
+.consult.resources h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: .5rem; }
+.consult.resources .lead { font-family: var(--body); font-size: 1rem; line-height: 1.6; margin-bottom: 0; }
+.resources h2 { font-family: var(--body); font-size: .76rem; font-weight: 400; letter-spacing: .18em; text-transform: uppercase; color: var(--olive); margin: 2.5rem 0 .75rem; }
+.resources li { padding: .8rem 0; }
+.resources li a { font-weight: 400; font-size: .98rem; text-decoration-thickness: 1px; }
+.resources li span { display: block; font-size: .86rem; line-height: 1.55; margin-top: .2rem; }
+.resources .note { font-size: .82rem; }
+
+/* Resources page: one tinted box per section; crisis numbers in solid olive */
+.resources h2 { margin: 1.25rem 0 0; padding: 1.4rem 1.25rem .6rem; background: #e3e1d0; }
+.resources ul { padding: 0 1.25rem .5rem; background: #e3e1d0; }
+.resources li { border-color: #bdbaa0; }
+.resources h2:first-of-type { margin-top: 2rem; }
+.resources h2:first-of-type, .resources h2:first-of-type + ul { background: var(--olive); color: var(--cream); }
+.resources h2:first-of-type + ul li { border-color: #7a7762; }
+.resources h2:first-of-type + ul li span { color: #e6e1d3; }

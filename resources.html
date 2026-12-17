@@ -9,8 +9,9 @@
   <meta property="og:title" content="Useful resources">
   <meta property="og:description" content="Websites and videos on wellbeing, anxiety, OCD, depression and autism.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="preload" href="bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script>document.documentElement.className = "js";</script>
 </head>
 <body>
 
@@ -18,7 +19,8 @@
 
   <header class="topbar">
     <a class="brand" href="index.html#top">Dr Olivia Hamlin</a>
-    <nav aria-label="Main">
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu &#9776;</button>
+    <nav id="menu" aria-label="Main">
       <a href="not-sure.html">Not sure where to start?</a>
       <a href="index.html#services">Services</a>
       <a href="index.html#process">Process</a>
@@ -72,5 +74,13 @@
     <p>This is not an emergency service. In a crisis, contact NHS 111, or call 999 in an emergency. Samaritans are available on 116 123.</p>
   </footer>
 
+  <script>
+    (function () {
+      var button = document.querySelector('.menu-button'), nav = document.querySelector('.topbar nav');
+      function set(open) { nav.classList.toggle('open', open); button.setAttribute('aria-expanded', open); button.innerHTML = open ? 'Close &times;' : 'Menu &#9776;'; }
+      button.addEventListener('click', function () { set(!nav.classList.contains('open')); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    })();
+  </script>
 </body>
 </html>

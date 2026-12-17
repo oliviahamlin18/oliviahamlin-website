@@ -193,3 +193,6 @@ nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
 .resources h2:first-of-type, .resources h2:first-of-type + ul { background: var(--olive); color: var(--cream); }
 .resources h2:first-of-type + ul li { border-color: #7a7762; }
 .resources h2:first-of-type + ul li span { color: #e6e1d3; }
+
+/* Home statement: Cormorant Garamond */
+.statement p { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(1.2rem, 1.8vw, 1.5rem); line-height: 1.6; max-width: 34em; }
